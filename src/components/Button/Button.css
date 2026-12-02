@@ -1,0 +1,36 @@
+:root {
+  --color-primary: #2563eb;
+  --color-primary-hover: #1d4ed8;
+  --color-destructive: #dc2626;
+  --color-destructive-hover: #b91c1c;
+  --color-secondary: #f1f5f9;
+  --color-border: #cbd5e1;
+  --color-text: #0f172a;
+  --color-text-inverse: #ffffff;
+  --radius-md: 8px;
+  --focus-ring: 0 0 0 3px rgba(37, 99, 235, 0.4);
+}
+
+.btn {
+  font-family: system-ui, sans-serif;
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.btn:focus-visible { outline: none; box-shadow: var(--focus-ring); }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.btn--sm { height: 32px; padding: 0 12px; font-size: 14px; }
+.btn--md { height: 40px; padding: 0 16px; font-size: 14px; }
+.btn--lg { height: 48px; padding: 0 24px; font-size: 16px; }
+
+.btn--primary { background: var(--color-primary); color: var(--color-text-inverse); }
+.btn--primary:hover:not(:disabled) { background: var(--color-primary-hover); }
+.btn--secondary { background: var(--color-secondary); color: var(--color-text); }
+.btn--outline { background: transparent; color: var(--color-text); border-color: var(--color-border); }
+.btn--ghost { background: transparent; color: var(--color-text); }
+.btn--ghost:hover:not(:disabled) { background: var(--color-secondary); }
+.btn--destructive { background: var(--color-destructive); color: var(--color-text-inverse); }
+.btn--destructive:hover:not(:disabled) { background: var(--color-destructive-hover); }
