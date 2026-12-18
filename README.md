@@ -14,3 +14,17 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+
+## About
+Ordin is my design system. It has React components, documented in Storybook.
+
+## Project structure
+- `src/` – All the main code. Components like Button live here.
+- `.storybook/` – Storybook settings. It finds stories inside `src/`.
+- `public/` – Files sent to the browser as they are, like the favicon.
+- `docs/` – Decision log: what I decided and why.
+- `practice/` – My HTML and CSS practice files.
+- `package.json` – List of packages and scripts (dev, build, storybook).
+- `package-lock.json` – Exact package versions, so every computer installs the same.
+- `vite.config.js` – Settings for Vite, the tool that runs and builds the app.
