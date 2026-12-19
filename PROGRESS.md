@@ -22,3 +22,22 @@ Weak topics (Revision 1 | 18 Dec | Score 1.5/5):
 - Why git fetch is needed before git status
 - Union type: what it is and why
 - Undo a wrong commit before push: git reset HEAD~1
+
+Day 2 | 18 Dec 2026 | Guide 1
+Done:
+- Opened every folder and wrote one line about each
+- Added About and Project structure to README
+- git add -> git commit -> git push. Commit 733a08a is live on GitHub.
+Learned:
+- add = choose files for the next commit (staging)
+- commit = save point, only on my computer
+- push = send commits to GitHub
+- package-lock.json keeps exact versions; .gitignore keeps node_modules off GitHub
+- <file> and "message" are placeholders. Replace them, don't type them.
+- The .mdx warning comes from Storybook looking for .mdx files in src/
+Stuck on:
+- Placeholders in commands (twice)
+- Finding the backtick key
+Next:
+- Day 3: practise status, add, commit, push, pull, log
+- Later: clean the old Vite text at the top of README
