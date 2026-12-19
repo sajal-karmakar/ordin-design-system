@@ -28,3 +28,8 @@ Ordin is my design system. It has React components, documented in Storybook.
 - `package.json` – List of packages and scripts (dev, build, storybook).
 - `package-lock.json` – Exact package versions, so every computer installs the same.
 - `vite.config.js` – Settings for Vite, the tool that runs and builds the app.
+
+## Git branches
+- New branch is for testing
+- Testing in branch does not change anything in main
+- After finishing work, branch is merged with main and branch is deleted after merging is done
