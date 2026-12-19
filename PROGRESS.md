@@ -72,7 +72,9 @@ Stuck on:
 - Why status said "up to date": forgot git fetch (2nd time)
 - Typo: got instead of git
 
-Revision 19 Dec: 1.5/2
+- Revision 19 Dec: 1.5/2
+- Revision 20 Dec: 3.5/5
+- Weak: git restore README.md (real filename, 5th time); green bar goes away on commit, not push
 
 Next:
 - Day 4: create a branch, make a change, merge it
