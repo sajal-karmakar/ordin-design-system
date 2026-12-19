@@ -79,3 +79,27 @@ Stuck on:
 Next:
 - Day 4: create a branch, make a change, merge it
 - Start with: what does git fetch do?
+
+## Day 4 | 20 Dec 2026 | Guide 1
+
+Done:
+- Created branch docs-branch-practice with git switch -c
+- Added "Git branches" section to README, commit 30fcf05
+- Switched to main: section was not there (commit was only in the branch)
+- Merged the branch into main (fast-forward), pushed, deleted the branch
+
+Learned:
+- Branch = safe place to test; main does not change
+- Merge from the branch that receives the work (I stay on main)
+- Fast-forward = main had no new commits, so Git just moved main forward
+- If both branches have new commits, Git makes a merge commit
+- LF/CRLF warning is not an error
+
+Stuck on:
+- git merge: needed a hint
+- Fast-forward: did not know when it fails
+- Sent screenshots before pressing Enter (3 times)
+- First README text was too thin ("New branch")
+
+Revision 20 Dec: 1.5/2
+Next: Day 5 – pull request on GitHub
