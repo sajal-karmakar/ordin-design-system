@@ -50,3 +50,30 @@ Weak: real filename/message inside commands (placeholders, 3rd time); .gitignore
 Next:
 - Day 3: practise status, add, commit, push, pull, log
 - Later: clean the old Vite text at the top of README
+
+## Day 3 | 19 Dec 2026 | Guide 1
+
+Done:
+- Fixed PROGRESS.md formatting on GitHub website and committed there
+- git restore PROGRESS.md to drop local changes, then git pull (fast-forward)
+- Added day 2 revision notes: add → commit → push, commit fd6ba71
+- Read git log --oneline
+
+Learned:
+- pull = bring GitHub changes to my computer; push = send mine to GitHub
+- Blank line needed after a list, or the next line joins the last bullet
+- `<...>` in Markdown hides text; wrap it in backticks
+- Green bar in VS Code = uncommitted change
+- "ahead by 1 commit" = committed but not pushed
+- git restore deletes uncommitted changes forever, so save them first
+
+Stuck on:
+- git restore <file>: needed the answer (placeholder, 4th time)
+- Why status said "up to date": forgot git fetch (2nd time)
+- Typo: got instead of git
+
+Revision 19 Dec: 1.5/2
+
+Next:
+- Day 4: create a branch, make a change, merge it
+- Start with: what does git fetch do?
