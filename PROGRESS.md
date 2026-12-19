@@ -44,6 +44,9 @@ Stuck on:
 - Placeholders in commands (twice)
 - Finding the backtick key
 
+Revision 19 Dec: 3/4
+Weak: real filename/message inside commands (placeholders, 3rd time); .gitignore = "don't send" list; add = choose, commit = save point
+
 Next:
 - Day 3: practise status, add, commit, push, pull, log
 - Later: clean the old Vite text at the top of README
