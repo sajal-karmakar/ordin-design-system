@@ -107,3 +107,34 @@ Stuck on:
 
 Next: 
 - Day 5 – pull request on GitHub
+
+## Day 5 | 20 Dec 2026 | Guide 1
+
+Done:
+- Created branch docs/pr-practice, added "Pull requests" section to README
+- First push of new branch: git push -u origin docs/pr-practice
+- Opened PR #1 with What/Why description
+- Reviewed in Files changed: 2 line comments + summary, submitted review
+- Fixed review feedback in the same branch (commit 5187bf2), PR updated itself
+- Merged with "Create a merge commit", deleted branch on GitHub and locally
+- Cleaned old remote branch name with git fetch --prune
+
+Learned:
+- PR = ask reviewers to check a branch before it goes into main
+- New branch needs -u origin <branch> on first push (sets upstream)
+- Review happens line by line in Files changed; "Start a review" groups comments
+- Can't approve my own PR
+- Fix feedback by pushing to the same branch; old comments become "Outdated"
+- GitHub "Create a merge commit" always makes a merge commit, even if fast-forward was possible
+- Local pull can still be fast-forward (my main had no new commits)
+
+Stuck on:
+- Ran -u alone (it is an option, needs git push before it)
+- Review summary: did not know what to write
+- First README text and review comment were unclear, needed 2-3 rewrites
+
+- Revision 20 Dec: 1.75/2
+- Weak: old comments are not deleted, they become Outdated
+
+Next:
+- Day 6 – break something in a practice branch, undo with git restore and git revert
