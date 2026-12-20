@@ -33,3 +33,8 @@ Ordin is my design system. It has React components, documented in Storybook.
 - New branch is for testing
 - Testing in branch does not change anything in main
 - After finishing work, branch is merged with main and branch is deleted after merging is done
+
+## Pull requests
+- A pull request is a request to reviewer to see my work in github on a branch. If it is approved, then it is merged into the main. 
+- We use a PR instead of pushing directly to main because of final approval. Without proper review, if it is merged with the main, the main can be broken. 
+- The review is done in the Files Changed tab, line by line. 
