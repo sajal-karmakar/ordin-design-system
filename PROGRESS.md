@@ -101,5 +101,9 @@ Stuck on:
 - Sent screenshots before pressing Enter (3 times)
 - First README text was too thin ("New branch")
 
-Revision 20 Dec: 1.5/2
-Next: Day 5 – pull request on GitHub
+- Revision 20 Dec: 1.5/2
+- Revision 20 Dec (2): 4/5
+- Weak: reading log: no "Merge branch" commit = fast-forward
+
+Next: 
+- Day 5 – pull request on GitHub
