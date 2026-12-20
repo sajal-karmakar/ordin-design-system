@@ -135,6 +135,8 @@ Stuck on:
 
 - Revision 20 Dec: 1.75/2
 - Weak: old comments are not deleted, they become Outdated
+- Revision 20 Dec (2): 4.25/5
+- Weak: fix PR feedback = commit + push to same branch; branch exists only if in git branch -a list (not commit message); typo in commit message (3rd time)
 
 Next:
 - Day 6 – break something in a practice branch, undo with git restore and git revert
