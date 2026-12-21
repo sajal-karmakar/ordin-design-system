@@ -140,3 +140,30 @@ Stuck on:
 
 Next:
 - Day 6 – break something in a practice branch, undo with git restore and git revert
+
+## Day 6 | 21 Dec 2026 | Guide 1
+
+Done:
+- Created branch practice/undo
+- Test A: added a dummy line, undid it with git restore README.md
+- Test B: staged a change, unstaged with git restore --staged, then discarded with git restore
+- Test C: committed and pushed a wrong line (b345e9d), undid it with git revert (844357a), pushed again
+- Closed the Vim editor with Esc, :wq, Enter
+
+Learned:
+- git restore <file> = discard unstaged changes (cannot get them back)
+- git restore --staged <file> = only unstage, the change stays in the file
+- git revert <hash> = new commit that does the opposite; old commit stays in history
+- Revert is safe after push: history is not rewritten, so teammates' copies still match
+- Revert stats are the exact mirror of the original (3+/1- became 1+/3-)
+- git status tells me the next command; read it first
+
+Stuck on:
+- Ran git restore with the branch name instead of the file name
+- Did not know why revert is safe after push
+
+- Revision 21 Dec: 1.5/2
+- Weak: "why revert is safe" missing; misread the question; did not open README to verify the revert
+
+Next:
+- Day 7: Guide 1 pass test (full flow without help)
