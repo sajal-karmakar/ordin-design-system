@@ -38,3 +38,5 @@ Ordin is my design system. It has React components, documented in Storybook.
 - A pull request is a request to reviewer to see my work in github on a branch. If it is approved, then it is merged into the main. 
 - We use a PR instead of pushing directly to main to keep it safe. Senior or team leads approve. Without proper review, if it is merged with the main, the main can be broken. 
 - The review is done in the Files Changed tab, line by line. 
+
+Dummy text to test git revert
