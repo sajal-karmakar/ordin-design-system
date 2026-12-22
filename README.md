@@ -40,5 +40,3 @@ Ordin is my design system. It has React components, documented in Storybook.
 - The review is done in the Files Changed tab, line by line. 
 
 For day 7 test, this line has been added.
-
-To learn git restore this line is being added
