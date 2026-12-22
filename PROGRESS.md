@@ -167,3 +167,25 @@ Stuck on:
 
 Next:
 - Day 7: Guide 1 pass test (full flow without help)
+
+## Day 7 | 22 Dec 2026 | Guide 1
+
+Done:
+- Did the full flow on practice/pass-test: branch, commit, push, restore, revert, PR, merge, pull
+- Reverted a pushed wrong line (9ad9bde) with 1994df1
+- Merged the PR (8bd601b) and updated local main
+
+Learned:
+- First push of a new branch needs git push -u origin <branch>; -u links it to GitHub
+- A branch is only a name for a commit, so I can restore a deleted branch from its hash
+- git reset --hard can permanently delete uncommitted work
+
+Stuck on:
+- First push failed; I merged locally instead of reading the error
+- Used my notes and Google
+
+- Revision 22 Dec: recall 3/3, final questions 2/2
+- Result: not passed yet (used help)
+
+Next:
+- Day 8: 15-minute retest without help, then Guide 2
